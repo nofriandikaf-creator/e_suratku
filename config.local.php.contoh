@@ -1,0 +1,12 @@
+<?php
+// Salin file ini menjadi config.local.php (di folder yang sama dengan config.php), lalu isi nilainya.
+// File config.local.php tidak boleh diunggah ke GitHub / dibagikan, dan sudah diblokir dari akses browser lewat .htaccess.
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'dokumen_pengadaan');
+define('DB_USER', 'esurat_app');            // user dari buat_user_db.sql
+define('DB_PASS', 'GANTI_PASSWORD_APLIKASI');
+define('NAMA_INSTANSI', 'PT Karya Utama');   // tampil di kop Lembar Disposisi
+define('ALAMAT_INSTANSI', 'Jl. Contoh No. 1, Makassar');
+// define('MIGRASI_OTOMATIS', false);       // aktifkan baris ini setelah database lengkap
+// define('ADMIN_LIHAT_RAHASIA', false);
+// define('SESI_MENIT', 30);
